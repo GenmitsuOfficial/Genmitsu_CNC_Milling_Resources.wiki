@@ -19,18 +19,10 @@
 
 # Tool Bit Parameters​​
 
-- ​​Cutting Angle:​​ 20° 
-<br/>
-<br/>
-​​-  Shank Diameter:​​ 3.175 mm  
-<br/>
-<br/>
-​​-  Overall Length:​​ 30 mm  
-<br/>
-<br/>
-​​-  Tip Diameter:​​ 0.1 mm  
-<br/>
-<br/>
+-​​Cutting Angle:​​ 20° 
+​​-Shank Diameter:​​ 3.175 mm  
+​​-Overall Length:​​ 30 mm  
+​​-Tip Diameter:​​ 0.1 mm  
 
 
 # gcode toolpath disaplay 
