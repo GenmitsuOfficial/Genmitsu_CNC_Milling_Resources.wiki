@@ -20,6 +20,7 @@
 # Tool Bit Parameters​​
 
 -​​Cutting Angle:​​ 20° 
+
 ​​-Shank Diameter:​​ 3.175 mm  
 ​​-Overall Length:​​ 30 mm  
 ​​-Tip Diameter:​​ 0.1 mm  
