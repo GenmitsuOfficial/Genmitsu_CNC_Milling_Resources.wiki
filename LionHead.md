@@ -1,15 +1,16 @@
 
 # CNC Machine
 
-4040
+- 4040 CNC
+
 <img width="650" alt="138042733aa366cfe82044fc1424c1b" src="https://github.com/user-attachments/assets/5031baf4-a601-4585-aaf1-e46b926562b8" />
-3030 
+- 3030 CNC
 <img width="397" alt="ef2ae7114db6dc5ceeb11038e701ebe" src="https://github.com/user-attachments/assets/6e493d6e-bac1-49f8-bade-d89fcf0ca568" />
 
 
 # A Axis 
 
-4th Axis Rotary Module for 4040 and 3030 Series CNC Machines
+- 4th Axis Rotary Module for 4040 and 3030 Series CNC Machines
 <img width="488" alt="7c9d5060c956922ba4f26c773ed732c" src="https://github.com/user-attachments/assets/fb075189-c125-47d8-88bd-d656e8110c37" />
 
 
