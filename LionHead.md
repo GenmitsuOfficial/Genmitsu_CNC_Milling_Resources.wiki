@@ -22,13 +22,13 @@
 - ​​Cutting Angle:​​ 20° 
 <br/>
 <br/>
-​​- Shank Diameter:​​ 3.175 mm 
+​​-  Shank Diameter:​​ 3.175 mm  
 <br/>
 <br/>
-​​- Overall Length:​​ 30 mm 
+​​-  Overall Length:​​ 30 mm  
 <br/>
 <br/>
-​​- Tip Diameter:​​ 0.1 mm 
+​​-  Tip Diameter:​​ 0.1 mm  
 <br/>
 <br/>
 
